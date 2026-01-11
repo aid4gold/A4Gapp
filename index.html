@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>FireGOLD Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              gold: {
+                100: '#FFF9E6',
+                200: '#FFECB3',
+                300: '#FFDF80',
+                400: '#FFD24D',
+                500: '#FFC51A',
+                600: '#E6AC00',
+                700: '#B38600',
+                800: '#806000',
+                900: '#4D3900',
+              },
+              fire: {
+                500: '#E63946',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom Scrollbar Styles */
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f3f4f6;
+      }
+      .dark ::-webkit-scrollbar-track {
+        background: #0f172a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background-color: #eab308;
+        border-radius: 20px;
+        border: 3px solid #f3f4f6;
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background-color: #eab308;
+        border: 3px solid #0f172a;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background-color: #ca8a04;
+      }
+      * {
+        scrollbar-width: thin;
+        scrollbar-color: #eab308 transparent;
+      }
+
+      /* OPRAVA PRO SPODNÍ LIŠTU (SAFE AREA) */
+      body {
+        text-wrap: pretty;
+        /* Přidá odsazení dole podle systémové lišty + malá rezerva */
+        padding-bottom: calc(env(safe-area-inset-bottom) + 20px) !important;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+      }
+
+      #root {
+        flex: 1;
+        width: 100%;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="/index.css">
+  </head>
+  <body class="bg-gray-50 dark:bg-slate-900 transition-colors duration-200 overflow-x-hidden w-full">
+    <div id="root" class="w-full overflow-x-hidden"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

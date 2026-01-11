@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Aid4GoldAkademie</string>
+    <string name="title_activity_main">A4G Akademie</string>
+    <string name="package_name">com.aid4gold.academy</string>
+    <string name="custom_url_scheme">com.aid4gold.academy</string>
+</resources>
